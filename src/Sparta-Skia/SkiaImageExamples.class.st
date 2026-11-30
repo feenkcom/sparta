@@ -44,6 +44,33 @@ SkiaImageExamples >> fromEmptyForm [
 	^ aSkiaImage
 ]
 
+{ #category : #examples }
+SkiaImageExamples >> fromFormSurvivesScavengeBetweenNativeCalls [
+	"The bitmap is not copied, so it must be pinned while the array is used. Otherwise a scavenge between creating the array and reading the pixels moves the bitmap, and the pixels are read from stale memory"
+
+	<gtExample>
+	<return: #SkiaImage>
+	| aForm theBits aHandle aSkiaImage |
+	aForm := Form extent: 2 @ 2 depth: 32.
+	aForm fillColor: Color red.
+	theBits := aForm bits copy.
+	aHandle := SkiaImage ffiLibrary
+			newArrayU8FromBitmap: theBits
+			during: [ :anArrayU8 | 
+				Smalltalk garbageCollectMost.
+				SkiaImage
+					primFromPixels: anArrayU8
+					width: 2
+					height: 2
+					rowBytes: 2 * 4
+					colorType: SkiaColorType BGRA8888 ].
+
+	self assert: aHandle isNull not.
+	aSkiaImage := SkiaImage fromNativeHandle: aHandle.
+	self assert: aSkiaImage asForm bits asByteArray equals: aForm bits asByteArray.
+	^ aSkiaImage
+]
+
 { #category : #'instance creation' }
 SkiaImageExamples >> fromForm_1x1 [
 	<gtExample>
