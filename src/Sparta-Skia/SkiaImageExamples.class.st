@@ -4,6 +4,27 @@ Class {
 	#category : #'Sparta-Skia-Examples'
 }
 
+{ #category : #examples }
+SkiaImageExamples >> fromBufferSurvivesScavengeBetweenNativeCalls [
+	"The buffer is not copied, so it must be pinned while the array is used. Otherwise a scavenge between creating the array and decoding it moves the buffer, and the decoder reads stale memory"
+
+	<gtExample>
+	<return: #SkiaImage>
+	| aBuffer aHandle |
+	aBuffer := self pngBytes.
+	aHandle := SkiaImage ffiLibrary
+			newArrayU8FromByteArray: aBuffer
+			during: [ :anArrayU8 | 
+				Smalltalk garbageCollectMost.
+				SkiaImage
+					primFromBuffer: anArrayU8
+					start: 0
+					end: aBuffer size - 1 ].
+
+	self assert: aHandle isNull not.
+	^ SkiaImage fromNativeHandle: aHandle
+]
+
 { #category : #'instance creation' }
 SkiaImageExamples >> fromEmptyForm [
 	<gtExample>
@@ -69,6 +90,17 @@ SkiaImageExamples >> fromForm_50x50 [
 	self assert: aSkiaImage asForm bits asByteArray equals: aForm bits asByteArray.
 
 	^ aSkiaImage
+]
+
+{ #category : #examples }
+SkiaImageExamples >> pngBytes [
+	"Answer new encoded bytes of a small image. A new array is young, so a scavenge moves it unless it is pinned"
+
+	| aForm |
+	aForm := Form extent: 4 @ 4 depth: 32.
+	aForm fillColor: Color red.
+	^ ByteArray
+		streamContents: [ :aStream | PNGReadWriter putForm: aForm onStream: aStream ]
 ]
 
 { #category : #'examples - null ptr' }
