@@ -108,7 +108,7 @@ SkiaParagraphTextStyle >> primGetColor [
 
 { #category : #'private - ffi' }
 SkiaParagraphTextStyle >> primGetFontSize [
-	^ self ffiCall: #(scalar skia_paragraph_text_style_get_font_size(self))
+	^ self ffiCall: #(float32 skia_paragraph_text_style_get_font_size(self))
 ]
 
 { #category : #'private - ffi' }
@@ -118,12 +118,12 @@ SkiaParagraphTextStyle >> primGetForeground [
 
 { #category : #'private - ffi' }
 SkiaParagraphTextStyle >> primGetLetterSpacing [
-	^ self ffiCall: #(scalar skia_paragraph_text_style_get_letter_spacing(self))
+	^ self ffiCall: #(float32 skia_paragraph_text_style_get_letter_spacing(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraphTextStyle >> primGetWordSpacing [
-	^ self ffiCall: #(scalar skia_paragraph_text_style_get_word_spacing(self))
+	^ self ffiCall: #(float32 skia_paragraph_text_style_get_word_spacing(self))
 ]
 
 { #category : #'private - ffi' }
@@ -148,7 +148,7 @@ SkiaParagraphTextStyle >> primSetFontFamily: aStringBox [
 
 { #category : #'private - ffi' }
 SkiaParagraphTextStyle >> primSetFontSize: aFontSize [
-	^ self ffiCall: #(void skia_paragraph_text_style_set_font_size(self, scalar aFontSize))
+	^ self ffiCall: #(void skia_paragraph_text_style_set_font_size(self, float32 aFontSize))
 ]
 
 { #category : #'private - ffi' }

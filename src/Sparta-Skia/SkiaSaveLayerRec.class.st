@@ -33,10 +33,10 @@ SkiaSaveLayerRec >> paint: aSkiaPaint [
 { #category : #'private - ffi' }
 SkiaSaveLayerRec >> primSetBoundsLeft: aLeft top: aTop right: aRight bottom: aBottom [
 	^ self ffiCall: #(void skia_layer_rec_set_bounds(self,
-		scalar aLeft,
-		scalar aTop,
-		scalar aRight,
-		scalar aBottom
+		float32 aLeft,
+		float32 aTop,
+		float32 aRight,
+		float32 aBottom
 	))
 ]
 

@@ -32,5 +32,5 @@ SkiaSvgDom >> containerExtent: aPoint [
 
 { #category : #'private - ffi' }
 SkiaSvgDom >> primSetContainerWidth: aWidth height: aHeight [
-	^ self ffiCall: #(void skia_svg_set_container_size(self, scalar aWidth, scalar aHeight))
+	^ self ffiCall: #(void skia_svg_set_container_size(self, float32 aWidth, float32 aHeight))
 ]

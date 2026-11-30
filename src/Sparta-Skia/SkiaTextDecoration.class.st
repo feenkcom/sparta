@@ -68,7 +68,7 @@ SkiaTextDecoration >> primGetStyle [
 
 { #category : #'private - ffi' }
 SkiaTextDecoration >> primGetThickness [
-	^ self ffiCall: #(scalar skia_paragraph_decoration_get_thickness(self))
+	^ self ffiCall: #(float32 skia_paragraph_decoration_get_thickness(self))
 ]
 
 { #category : #'private - ffi' }
@@ -93,7 +93,7 @@ SkiaTextDecoration >> primSetStyle: aSkiaTextDecorationStyle [
 
 { #category : #'private - ffi' }
 SkiaTextDecoration >> primSetThickness: aNumber [
-	^ self ffiCall: #(void skia_paragraph_decoration_set_thickness(self, scalar aNumber))
+	^ self ffiCall: #(void skia_paragraph_decoration_set_thickness(self, float32 aNumber))
 ]
 
 { #category : #'private - ffi' }

@@ -8,9 +8,9 @@ Class {
 SkiaConicalGradientShader class >> primCreateStart: aStartPoint radius: aStartRadius end: anEndPoint radius: anEndRadius colors: theColors positions: thePositions mode: aTileMode flags: theBitFlags matrix: anOptionalMatrix [
 	^ self ffiCall: #(void* skia_gradient_two_point_conical_create(
 		GtPointBoxF32 aStartPoint,
-		scalar aStartRadius,
+		float32 aStartRadius,
 		GtPointBoxF32 anEndPoint,
-		scalar anEndRadius,
+		float32 anEndRadius,
 		SkiaArrayColor theColors,
 		GtArrayBoxF32 thePositions,
 		SkiaTileMode aTileMode,

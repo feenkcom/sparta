@@ -24,8 +24,8 @@ SkiaSweepGradientShader class >> center: aCenterPoint startAngle: aStartAngle en
 SkiaSweepGradientShader class >> primCreateAt: aCenter startAngle: aStartAngle endAngle: anEndAngle colors: theColors positions: thePositions mode: aTileMode flags: theBitFlags matrix: anOptionalMatrix [
 	^ self ffiCall: #(void* skia_gradient_sweep_create(
 		GtPointBoxF32 aCenter,
-		scalar aStartAngle,
-		scalar anEndAngle,
+		float32 aStartAngle,
+		float32 anEndAngle,
 		SkiaArrayColor theColors,
 		GtArrayBoxF32 thePositions,
 		SkiaTileMode aTileMode,
