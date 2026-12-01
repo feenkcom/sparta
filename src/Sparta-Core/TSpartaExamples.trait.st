@@ -2155,7 +2155,6 @@ TSpartaExamples >> translateFillRectangle [
 TSpartaExamples >> trianglePathAbsolute [
 	<gtExample>
 	<return: #SkiaPath>
-	<return: #SpartaCairoPath>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2175,7 +2174,6 @@ TSpartaExamples >> trianglePathAbsolute [
 TSpartaExamples >> trianglePathRelative [
 	<gtExample>
 	<return: #SkiaPath>
-	<return: #SpartaCairoPath>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
