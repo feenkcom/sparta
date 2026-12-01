@@ -183,7 +183,6 @@ TSpartaExamples classSide >> exampleFillRectangle [
 TSpartaExamples >> arc_0_to_0 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -214,7 +213,6 @@ TSpartaExamples >> arc_0_to_0 [
 TSpartaExamples >> arc_0_to_180 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -245,7 +243,6 @@ TSpartaExamples >> arc_0_to_180 [
 TSpartaExamples >> arc_0_to_270 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -276,7 +273,6 @@ TSpartaExamples >> arc_0_to_270 [
 TSpartaExamples >> arc_0_to_360 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -307,7 +303,6 @@ TSpartaExamples >> arc_0_to_360 [
 TSpartaExamples >> arc_0_to_450 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -338,7 +333,6 @@ TSpartaExamples >> arc_0_to_450 [
 TSpartaExamples >> arc_0_to_90 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -369,7 +363,6 @@ TSpartaExamples >> arc_0_to_90 [
 TSpartaExamples >> arc_0_to_minus_270 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -400,7 +393,6 @@ TSpartaExamples >> arc_0_to_minus_270 [
 TSpartaExamples >> arc_0_to_minus_360 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -431,7 +423,6 @@ TSpartaExamples >> arc_0_to_minus_360 [
 TSpartaExamples >> arc_0_to_minus_90 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -462,7 +453,6 @@ TSpartaExamples >> arc_0_to_minus_90 [
 TSpartaExamples >> arc_90_to_180 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -493,7 +483,6 @@ TSpartaExamples >> arc_90_to_180 [
 TSpartaExamples >> arc_ccw_from_100_100_to_100_100_angle_360 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -524,7 +513,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_100_100_angle_360 [
 TSpartaExamples >> arc_ccw_from_100_100_to_100_200_angle_180 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -555,7 +543,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_100_200_angle_180 [
 TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_270 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -586,7 +573,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_270 [
 TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_270_negated [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -617,7 +603,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_270_negated [
 TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_90 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -648,7 +633,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_90 [
 TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_90_negated [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -679,7 +663,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_150_150_angle_90_negated [
 TSpartaExamples >> arc_ccw_from_100_100_to_50_150_angle_270 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -710,7 +693,6 @@ TSpartaExamples >> arc_ccw_from_100_100_to_50_150_angle_270 [
 TSpartaExamples >> arc_cw_from_100_100_to_100_100_angle_360 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -741,7 +723,6 @@ TSpartaExamples >> arc_cw_from_100_100_to_100_100_angle_360 [
 TSpartaExamples >> arc_cw_from_100_100_to_100_200_angle_180 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -772,7 +753,6 @@ TSpartaExamples >> arc_cw_from_100_100_to_100_200_angle_180 [
 TSpartaExamples >> arc_cw_from_100_100_to_150_150_angle_90 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -803,7 +783,6 @@ TSpartaExamples >> arc_cw_from_100_100_to_150_150_angle_90 [
 TSpartaExamples >> arc_cw_from_100_100_to_50_150_angle_270 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -834,7 +813,6 @@ TSpartaExamples >> arc_cw_from_100_100_to_50_150_angle_270 [
 TSpartaExamples >> arc_cw_from_100_200_to_50_150_angle_90 [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1215,7 +1193,6 @@ TSpartaExamples >> benchmarkTransformTranslateBy [
 TSpartaExamples >> clipCircle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1241,7 +1218,6 @@ TSpartaExamples >> clipCircle [
 TSpartaExamples >> clipRectangleOnce [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1267,7 +1243,6 @@ TSpartaExamples >> clipRectangleOnce [
 TSpartaExamples >> clipRectangleTwice [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1301,7 +1276,6 @@ TSpartaExamples >> clipRectangleTwice [
 TSpartaExamples >> clipRoundedRectangle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1357,7 +1331,6 @@ TSpartaExamples >> donut [
 TSpartaExamples >> drawCanvasWithBlurTo [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #MessageNotUnderstood>
 	| aSourceCanvas aDestinationCanvas |
 	aSourceCanvas := self fillTriangleWithLinearGradient.
@@ -1377,7 +1350,6 @@ TSpartaExamples >> drawCanvasWithBlurTo [
 TSpartaExamples >> drawLinearGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1399,7 +1371,6 @@ TSpartaExamples >> drawLinearGradient [
 TSpartaExamples >> drawLinearGradientMiddleStops [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1421,7 +1392,6 @@ TSpartaExamples >> drawLinearGradientMiddleStops [
 TSpartaExamples >> drawLinearGradientPartial [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1443,7 +1413,6 @@ TSpartaExamples >> drawLinearGradientPartial [
 TSpartaExamples >> drawRadialGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1465,7 +1434,6 @@ TSpartaExamples >> drawRadialGradient [
 TSpartaExamples >> drawRadialGradientMiddleStops [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1487,7 +1455,6 @@ TSpartaExamples >> drawRadialGradientMiddleStops [
 TSpartaExamples >> drawRadialGradientPartial [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aGradient |
 	aCanvas := self class canvas: 400 @ 400.
@@ -1509,7 +1476,6 @@ TSpartaExamples >> drawRadialGradientPartial [
 TSpartaExamples >> fillCircleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1526,7 +1492,6 @@ TSpartaExamples >> fillCircleWithGrayColor [
 TSpartaExamples >> fillRectangleSurface [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas anImageCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1549,7 +1514,6 @@ TSpartaExamples >> fillRectangleSurface [
 TSpartaExamples >> fillRectangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1566,7 +1530,6 @@ TSpartaExamples >> fillRectangleWithGrayColor [
 TSpartaExamples >> fillRectangleWithLinearGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPaint |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1589,7 +1552,6 @@ TSpartaExamples >> fillRectangleWithLinearGradient [
 TSpartaExamples >> fillRectangleWithRadialGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPaint |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1612,7 +1574,6 @@ TSpartaExamples >> fillRectangleWithRadialGradient [
 TSpartaExamples >> fillRoundedRectangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1631,7 +1592,6 @@ TSpartaExamples >> fillRoundedRectangleWithGrayColor [
 TSpartaExamples >> fillTriangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1656,7 +1616,6 @@ TSpartaExamples >> fillTriangleWithGrayColor [
 TSpartaExamples >> fillTriangleWithLinearGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath aPaint |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1687,7 +1646,6 @@ TSpartaExamples >> fillTriangleWithLinearGradient [
 TSpartaExamples >> fillTriangleWithRadialGradient [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath aPaint |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1718,7 +1676,6 @@ TSpartaExamples >> fillTriangleWithRadialGradient [
 TSpartaExamples >> fillTwoRectanglesWithColorsAndAlpha [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1742,7 +1699,6 @@ TSpartaExamples >> fillTwoRectanglesWithColorsAndAlpha [
 TSpartaExamples >> fillTwoRectanglesWithColorsAndAlphaComposeSource [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1767,7 +1723,6 @@ TSpartaExamples >> fillTwoRectanglesWithColorsAndAlphaComposeSource [
 TSpartaExamples >> fillTwoRectanglesWithColorsSemiTransparent [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1789,7 +1744,6 @@ TSpartaExamples >> fillTwoRectanglesWithColorsSemiTransparent [
 TSpartaExamples >> mario [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| mario colors pixel canvas |
 	mario := #(#(0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1) #(0 0 0 0 0 0 2 2 2 2 2 0 0 0 1 1) #(0 0 0 0 0 2 2 2 2 2 2 2 2 2 1 1) #(0 0 0 0 0 3 3 3 1 1 3 1 0 3 3 3) #(0 0 0 0 3 1 3 1 1 1 3 1 1 3 3 3) #(0 0 0 0 3 1 3 3 1 1 1 3 1 1 1 3) #(0 0 0 0 3 3 1 1 1 1 3 3 3 3 3 0) #(0 0 0 0 0 0 1 1 1 1 1 1 1 3 0 0) #(0 0 3 3 3 3 3 2 3 3 3 2 3 0 0 0) #(0 3 3 3 3 3 3 3 2 3 3 3 2 0 0 3) #(1 1 3 3 3 3 3 3 2 2 2 2 2 0 0 3) #(1 1 1 0 2 2 3 2 2 1 2 2 1 2 3 3) #(0 1 0 3 2 2 2 2 2 2 2 2 2 2 3 3) #(0 0 3 3 3 2 2 2 2 2 2 2 2 2 3 3) #(0 3 3 3 2 2 2 2 2 2 2 0 0 0 0 0) #(0 3 0 0 2 2 2 2 0 0 0 0 0 0 0 0)).
@@ -1818,7 +1772,6 @@ TSpartaExamples >> mario [
 TSpartaExamples >> rotateFillRectangle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1841,7 +1794,6 @@ TSpartaExamples >> rotateFillRectangle [
 TSpartaExamples >> scaleFillRectangle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1891,7 +1843,6 @@ TSpartaExamples >> shadow [
 TSpartaExamples >> strokeCircleWithBoxShadow [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1912,7 +1863,6 @@ TSpartaExamples >> strokeCircleWithBoxShadow [
 TSpartaExamples >> strokeCircleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1930,7 +1880,6 @@ TSpartaExamples >> strokeCircleWithGrayColor [
 TSpartaExamples >> strokeLineWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aLine |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1949,7 +1898,6 @@ TSpartaExamples >> strokeLineWithGrayColor [
 TSpartaExamples >> strokeLineWithGrayColorCapButt [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aLine |
 	aCanvas := self class canvas: 400 @ 300.
@@ -1975,7 +1923,6 @@ TSpartaExamples >> strokeLineWithGrayColorCapButt [
 TSpartaExamples >> strokeLineWithGrayColorCapRound [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aLine |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2001,7 +1948,6 @@ TSpartaExamples >> strokeLineWithGrayColorCapRound [
 TSpartaExamples >> strokeLineWithGrayColorCapSquare [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aLine |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2027,7 +1973,6 @@ TSpartaExamples >> strokeLineWithGrayColorCapSquare [
 TSpartaExamples >> strokeRectangleWithBoxShadow [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2048,7 +1993,6 @@ TSpartaExamples >> strokeRectangleWithBoxShadow [
 TSpartaExamples >> strokeRectangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2066,7 +2010,6 @@ TSpartaExamples >> strokeRectangleWithGrayColor [
 TSpartaExamples >> strokeRoundedRectangleWithBoxShadow [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2089,7 +2032,6 @@ TSpartaExamples >> strokeRoundedRectangleWithBoxShadow [
 TSpartaExamples >> strokeRoundedRectangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2109,7 +2051,6 @@ TSpartaExamples >> strokeRoundedRectangleWithGrayColor [
 TSpartaExamples >> strokeTriangleWithGrayColor [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas aPath |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2150,7 +2091,6 @@ TSpartaExamples >> textRunWithMetrics [
 TSpartaExamples >> translateAndClipFillRectangle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
@@ -2193,7 +2133,6 @@ TSpartaExamples >> translateAndClipFillRectangle [
 TSpartaExamples >> translateFillRectangle [
 	<gtExample>
 	<return: #SkiaCanvas>
-	<return: #SpartaCairoCanvas>
 	<return: #Error>
 	| aCanvas |
 	aCanvas := self class canvas: 400 @ 300.
