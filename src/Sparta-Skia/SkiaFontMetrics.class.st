@@ -120,77 +120,77 @@ SkiaFontMetrics >> maxCharWidth [
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetAscent [
-	^ self ffiCall: #(scalar skia_font_metrics_get_ascent(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_ascent(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetAverageCharWidth [
-	^ self ffiCall: #(scalar skia_font_metrics_get_avg_char_width(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_avg_char_width(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetBottom [
-	^ self ffiCall: #(scalar skia_font_metrics_get_bottom(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_bottom(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetCapHeight [
-	^ self ffiCall: #(scalar skia_font_metrics_get_cap_height(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_cap_height(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetDescent [
-	^ self ffiCall: #(scalar skia_font_metrics_get_descent(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_descent(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetLeading [
-	^ self ffiCall: #(scalar skia_font_metrics_get_leading(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_leading(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetMaxCharWidth [
-	^ self ffiCall: #(scalar skia_font_metrics_get_max_char_width(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_max_char_width(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetStrikeoutPosition [
-	^ self ffiCall: #(scalar skia_font_metrics_get_strikeout_position(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_strikeout_position(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetStrikeoutThickness [
-	^ self ffiCall: #(scalar skia_font_metrics_get_strikeout_thickness(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_strikeout_thickness(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetTop [
-	^ self ffiCall: #(scalar skia_font_metrics_get_top(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_top(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetUnderlinePosition [
-	^ self ffiCall: #(scalar skia_font_metrics_get_underline_position(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_underline_position(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetUnderlineThickness [
-	^ self ffiCall: #(scalar skia_font_metrics_get_underline_thickness(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_underline_thickness(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetXHeight [
-	^ self ffiCall: #(scalar skia_font_metrics_get_x_height(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_x_height(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetXMax [
-	^ self ffiCall: #(scalar skia_font_metrics_get_x_max(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_x_max(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFontMetrics >> primGetXMin [
-	^ self ffiCall: #(scalar skia_font_metrics_get_x_min(self))
+	^ self ffiCall: #(float32 skia_font_metrics_get_x_min(self))
 ]
 
 { #category : #accessing }

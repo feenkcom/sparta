@@ -265,7 +265,7 @@ SkiaPaint >> primGetStrokeJoin [
 
 { #category : #'private - ffi' }
 SkiaPaint >> primGetStrokeMiter [
-	self ffiCall: #(scalar skia_paint_get_stroke_miter(self))
+	self ffiCall: #(float32 skia_paint_get_stroke_miter(self))
 ]
 
 { #category : #'private - ffi' }
@@ -355,7 +355,7 @@ SkiaPaint >> primSetStrokeJoin: aSkiaJoinStyle [
 
 { #category : #'private - ffi' }
 SkiaPaint >> primSetStrokeMiter: aStrokeMiter [
-	self ffiCall: #(void skia_paint_set_stroke_miter(self, scalar aStrokeMiter))
+	self ffiCall: #(void skia_paint_set_stroke_miter(self, float32 aStrokeMiter))
 ]
 
 { #category : #'private - ffi' }

@@ -399,11 +399,11 @@ SkiaSurfaceCanvas >> primClearR: r g: g b: b a: a [
 SkiaSurfaceCanvas >> primClipCircleX: aX y: aY radius: aRadius offsetX: anOffsetX offsetY: anOffsetY [
 	self ffiCall: #(void skia_canvas_clip_circle(
 		self,
-		scalar aX,
-		scalar aY,
-		scalar aRadius,
-		scalar anOffsetX,
-		scalar anOffsetY))
+		float32 aX,
+		float32 aY,
+		float32 aRadius,
+		float32 anOffsetX,
+		float32 anOffsetY))
 ]
 
 { #category : #'private - ffi clip' }
@@ -420,8 +420,8 @@ SkiaSurfaceCanvas >> primClipGetLocalBounds: aSkiaRectangleF32 [
 SkiaSurfaceCanvas >> primClipPath: aSkiaPath offsetX: anOffsetX offsetY: anOffsetY clipOp: aSkiaClipOp antiAlias: isAntiAlias [
 	self ffiCall: #(void skia_canvas_clip_path(self,
 		SkiaPath aSkiaPath,
-		scalar anOffsetX,
-		scalar anOffsetY,
+		float32 anOffsetX,
+		float32 anOffsetY,
 		SkiaClipOp aSkiaClipOp,
 		bool isAntiAlias))
 ]
@@ -429,8 +429,8 @@ SkiaSurfaceCanvas >> primClipPath: aSkiaPath offsetX: anOffsetX offsetY: anOffse
 { #category : #'private - ffi clip' }
 SkiaSurfaceCanvas >> primClipRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom offsetX: anOffsetX offsetY: anOffsetY clipOp: aSkiaClipOp antiAlias: isAntiAlias [	
 	self ffiCall: #(void skia_canvas_clip_rect(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar anOffsetX, scalar anOffsetY,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 anOffsetX, float32 anOffsetY,
 		SkiaClipOp aSkiaClipOp,
 		bool isAntiAlias))
 ]
@@ -438,9 +438,9 @@ SkiaSurfaceCanvas >> primClipRectangleLeft: aLeft top: aTop right: aRight bottom
 { #category : #'private - ffi clip' }
 SkiaSurfaceCanvas >> primClipRoundedRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom radiusTopLeft: aTopLeftRadius topRight: aTopRightRadius bottomRight: aBottomRightRadius bottomLeft: aBottomLeftRadius offsetX: anOffsetX offsetY: anOffsetY [
 	self ffiCall: #(void skia_canvas_clip_rounded_rectangle(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar aTopLeftRadius, scalar aTopRightRadius, scalar aBottomRightRadius, scalar aBottomLeftRadius,
-		scalar anOffsetX, scalar anOffsetY))
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 aTopLeftRadius, float32 aTopRightRadius, float32 aBottomRightRadius, float32 aBottomLeftRadius,
+		float32 anOffsetX, float32 anOffsetY))
 ]
 
 { #category : #'private - ffi' }
@@ -451,7 +451,7 @@ SkiaSurfaceCanvas >> primConcatMatrix: aSkiaMatrix [
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawCircleX: aX y: aY radius: aRadius paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_circle(self,
-		scalar aX, scalar aY, scalar aRadius,
+		float32 aX, float32 aY, float32 aRadius,
 		SkiaPaint aSkiaPaint))
 ]
 
@@ -466,19 +466,19 @@ SkiaSurfaceCanvas >> primDrawColorR: r g: g b: b a: a blendMode: aBlendMode [
 SkiaSurfaceCanvas >> primDrawImage: aSkiaImage x: aX y: aY paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_image(self,
 		SkiaImage aSkiaImage,
-		scalar aX, scalar aY,
+		float32 aX, float32 aY,
 		SkiaPaint aSkiaPaint))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawLineFromX: aFromX y: aFromY toX: aToX y: aToY paint: aSkiaPaint [
-	self ffiCall: #(void skia_canvas_draw_line(self, scalar aFromX, scalar aFromY, scalar aToX, scalar aToY, SkiaPaint aSkiaPaint))
+	self ffiCall: #(void skia_canvas_draw_line(self, float32 aFromX, float32 aFromY, float32 aToX, float32 aToY, SkiaPaint aSkiaPaint))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawOvalLeft: aLeft top: aTop right: aRight bottom: aBottom paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_oval(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
 		SkiaPaint aSkiaPaint))
 ]
 
@@ -494,21 +494,21 @@ SkiaSurfaceCanvas >> primDrawPath: aSkiaPath paint: aSkiaPaint [
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawPointX: aX y: aY paint: aSkiaPaint [
-	self ffiCall: #(void skia_canvas_draw_point(self, scalar aX, scalar aY, SkiaPaint aSkiaPaint))
+	self ffiCall: #(void skia_canvas_draw_point(self, float32 aX, float32 aY, SkiaPaint aSkiaPaint))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_rectangle(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
 		SkiaPaint aSkiaPaint))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primDrawRoundedRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom radiusTopLeft: aTopLeftRadius topRight: aTopRightRadius bottomRight: aBottomRightRadius bottomLeft: aBottomLeftRadius paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_rounded_rectangle(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar aTopLeftRadius, scalar aTopRightRadius, scalar aBottomRightRadius, scalar aBottomLeftRadius,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 aTopLeftRadius, float32 aTopRightRadius, float32 aBottomRightRadius, float32 aBottomLeftRadius,
 		SkiaPaint aSkiaPaint))
 ]
 
@@ -516,7 +516,7 @@ SkiaSurfaceCanvas >> primDrawRoundedRectangleLeft: aLeft top: aTop right: aRight
 SkiaSurfaceCanvas >> primDrawTextBlob: aSkiaTextBlob x: aX y: aY paint: aSkiaPaint [
 	self ffiCall: #(void skia_canvas_draw_text_blob(self,
 		SkiaTextBlob aSkiaTextBlob,
-		scalar aX, scalar aY,
+		float32 aX, float32 aY,
 		SkiaPaint aSkiaPaint))
 ]
 
@@ -524,7 +524,7 @@ SkiaSurfaceCanvas >> primDrawTextBlob: aSkiaTextBlob x: aX y: aY paint: aSkiaPai
 SkiaSurfaceCanvas >> primDrawTextBlob: aSkiaTextBlob x: aX y: aY r: aRed g: aGreen b: aBlue a: anAlpha antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_draw_text_blob_with_color(self,
 		SkiaTextBlob aSkiaTextBlob,
-		scalar aX, scalar aY,
+		float32 aX, float32 aY,
 		uint8 aRed, uint8 aGreen, uint8 aBlue, uint8 anAlpha,
 		bool isAntialias))
 ]
@@ -533,7 +533,7 @@ SkiaSurfaceCanvas >> primDrawTextBlob: aSkiaTextBlob x: aX y: aY r: aRed g: aGre
 SkiaSurfaceCanvas >> primDrawTextBlobBlack: aSkiaTextBlob x: aX y: aY antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_draw_text_blob_with_black_color(self,
 		SkiaTextBlob aSkiaTextBlob,
-		scalar aX, scalar aY,
+		float32 aX, float32 aY,
 		bool isAntialias))
 ]
 
@@ -541,13 +541,13 @@ SkiaSurfaceCanvas >> primDrawTextBlobBlack: aSkiaTextBlob x: aX y: aY antialias:
 SkiaSurfaceCanvas >> primFillImage: aSkiaImage x: aX y: aY [
 	self ffiCall: #(void skia_canvas_fill_image_without_paint(self,
 		SkiaImage aSkiaImage,
-		scalar aX, scalar aY))
+		float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi optimized' }
 SkiaSurfaceCanvas >> primFillRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom r: aRed g: aGreen b: aBlue a: anAlpha antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_fill_rectangle_with_color(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
 		uint8 aRed, uint8 aGreen, uint8 aBlue, uint8 anAlpha,
 		bool isAntialias))
 ]
@@ -555,8 +555,8 @@ SkiaSurfaceCanvas >> primFillRectangleLeft: aLeft top: aTop right: aRight bottom
 { #category : #'private - ffi optimized' }
 SkiaSurfaceCanvas >> primFillRoundedRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom radiusTopLeft: aTopLeftRadius topRight: aTopRightRadius bottomRight: aBottomRightRadius bottomLeft: aBottomLeftRadius r: aRed g: aGreen b: aBlue a: anAlpha antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_fill_rounded_rectangle_with_color(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar aTopLeftRadius, scalar aTopRightRadius, scalar aBottomRightRadius, scalar aBottomLeftRadius,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 aTopLeftRadius, float32 aTopRightRadius, float32 aBottomRightRadius, float32 aBottomLeftRadius,
 		uint8 aRed, uint8 aGreen, uint8 aBlue, uint8 anAlpha,
 		bool isAntialias))
 ]
@@ -583,12 +583,12 @@ SkiaSurfaceCanvas >> primQuickRejectPath: aSkiaPath [
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primQuickRejectRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom [
-	self ffiCall: #(bool skia_canvas_quick_reject_rectangle (self,scalar aLeft, scalar aTop, scalar aRight, scalar aBottom))
+	self ffiCall: #(bool skia_canvas_quick_reject_rectangle (self,float32 aLeft, float32 aTop, float32 aRight, float32 aBottom))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primRenderSvg: aSkiaSvgDom x: aX y: aY [
-	self ffiCall: #(void skia_canvas_render_svg(self, void* aSkiaSvgDom, scalar aX, scalar aY))
+	self ffiCall: #(void skia_canvas_render_svg(self, void* aSkiaSvgDom, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }
@@ -603,7 +603,7 @@ SkiaSurfaceCanvas >> primRestoreToCount: aNumber [
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primRotate: theDegrees x: aX y: aY [
-	^ self ffiCall: #(void skia_canvas_skew(self, scalar theDegrees, scalar aX, scalar aY))
+	^ self ffiCall: #(void skia_canvas_skew(self, float32 theDegrees, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }
@@ -618,7 +618,7 @@ SkiaSurfaceCanvas >> primSaveLayer: aSkiaSaveLayerRec [
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primScaleX: aX y: aY [
-	^ self ffiCall: #(void skia_canvas_scale(self, scalar aX, scalar aY))
+	^ self ffiCall: #(void skia_canvas_scale(self, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }
@@ -628,31 +628,31 @@ SkiaSurfaceCanvas >> primSetMatrix: aSkiaMatrix [
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primSkewX: aX y: aY [
-	^ self ffiCall: #(void skia_canvas_skew(self, scalar aX, scalar aY))
+	^ self ffiCall: #(void skia_canvas_skew(self, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi optimized' }
 SkiaSurfaceCanvas >> primStrokeRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom r: aRed g: aGreen b: aBlue a: anAlpha width: aWidth antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_stroke_rectangle_with_color(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
 		uint8 aRed, uint8 aGreen, uint8 aBlue, uint8 anAlpha,
-		scalar aWidth,
+		float32 aWidth,
 		bool isAntialias))
 ]
 
 { #category : #'private - ffi optimized' }
 SkiaSurfaceCanvas >> primStrokeRoundedRectangleLeft: aLeft top: aTop right: aRight bottom: aBottom radiusTopLeft: aTopLeftRadius topRight: aTopRightRadius bottomRight: aBottomRightRadius bottomLeft: aBottomLeftRadius r: aRed g: aGreen b: aBlue a: anAlpha width: aWidth antialias: isAntialias [
 	self ffiCall: #(void skia_canvas_stroke_rounded_rectangle_with_color(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar aTopLeftRadius, scalar aTopRightRadius, scalar aBottomRightRadius, scalar aBottomLeftRadius,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 aTopLeftRadius, float32 aTopRightRadius, float32 aBottomRightRadius, float32 aBottomLeftRadius,
 		uint8 aRed, uint8 aGreen, uint8 aBlue, uint8 anAlpha,
-		scalar aWidth,
+		float32 aWidth,
 		bool isAntialias))
 ]
 
 { #category : #'private - ffi' }
 SkiaSurfaceCanvas >> primTranslateX: aX y: aY [
-	^ self ffiCall: #(void skia_canvas_translate(self, scalar aX, scalar aY))
+	^ self ffiCall: #(void skia_canvas_translate(self, float32 aX, float32 aY))
 ]
 
 { #category : #'api - clip' }

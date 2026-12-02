@@ -77,17 +77,17 @@ SkiaParagraphPlaceholderStyle >> primSetAlignment: aSkiaParagraphPlaceholderAlig
 
 { #category : #'private - ffi' }
 SkiaParagraphPlaceholderStyle >> primSetBaselineOffset: aBaselineOffset [
-	self ffiCall: #(void skia_paragraph_placeholder_style_set_baseline_offset(self, scalar aBaselineOffset))
+	self ffiCall: #(void skia_paragraph_placeholder_style_set_baseline_offset(self, float32 aBaselineOffset))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraphPlaceholderStyle >> primSetHeight: aHeight [
-	self ffiCall: #(void skia_paragraph_placeholder_style_set_height(self, scalar aHeight))
+	self ffiCall: #(void skia_paragraph_placeholder_style_set_height(self, float32 aHeight))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraphPlaceholderStyle >> primSetWidth: aWidth [
-	self ffiCall: #(void skia_paragraph_placeholder_style_set_width(self, scalar aWidth))
+	self ffiCall: #(void skia_paragraph_placeholder_style_set_width(self, float32 aWidth))
 ]
 
 { #category : #accessing }

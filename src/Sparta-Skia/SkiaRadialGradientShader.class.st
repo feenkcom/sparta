@@ -23,7 +23,7 @@ SkiaRadialGradientShader class >> center: aCenterPoint radius: aRadius colors: t
 SkiaRadialGradientShader class >> primCreateAt: aCenter radius: aRadius colors: theColors positions: thePositions mode: aTileMode flags: theBitFlags matrix: anOptionalMatrix [
 	^ self ffiCall: #(void* skia_gradient_radial_create(
 		GtPointBoxF32 aCenter,
-		scalar aRadius,
+		float32 aRadius,
 		SkiaArrayColor theColors,
 		GtArrayBoxF32 thePositions,
 		SkiaTileMode aTileMode,

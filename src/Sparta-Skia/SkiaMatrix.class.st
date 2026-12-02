@@ -59,9 +59,9 @@ SkiaMatrix >> primGetAll: aBoxerArrayF32 [
 SkiaMatrix >> primSetScaleX: scaleX skewX: skewX transX: transX skewY: skewY scaleY: scaleY transY: transY perspX: perspX perspY: perspY persp: persp [
 
 	self ffiCall: #(void skia_matrix_set_all (self,
-		scalar scaleX, scalar skewX, scalar transX,
-		scalar skewY, scalar scaleY, scalar transY,
-		scalar perspX, scalar perspY, scalar persp))
+		float32 scaleX, float32 skewX, float32 transX,
+		float32 skewY, float32 scaleY, float32 transY,
+		float32 perspX, float32 perspY, float32 persp))
 ]
 
 { #category : #initialization }

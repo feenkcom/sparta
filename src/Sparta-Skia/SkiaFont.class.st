@@ -19,7 +19,7 @@ SkiaFont class >> primCreate [
 
 { #category : #'private - ffi' }
 SkiaFont class >> primNewTypeface: aSkiaTypeface size: aSize [
-	^ self ffiCall: #(void* skia_font_from_typeface(SkiaTypeface aSkiaTypeface, scalar aSize))
+	^ self ffiCall: #(void* skia_font_from_typeface(SkiaTypeface aSkiaTypeface, float32 aSize))
 ]
 
 { #category : #'private - ffi' }
@@ -260,7 +260,7 @@ SkiaFont >> primGetHinting [
 
 { #category : #'private - ffi' }
 SkiaFont >> primGetLineSpacing [
-	^ self ffiCall: #(scalar skia_font_get_spacing(self))
+	^ self ffiCall: #(float32 skia_font_get_spacing(self))
 ]
 
 { #category : #'private - ffi' }
@@ -270,17 +270,17 @@ SkiaFont >> primGetMetrics [
 
 { #category : #'private - ffi' }
 SkiaFont >> primGetScaleX [
-	^ self ffiCall: #(scalar skia_font_get_scale_x(self))
+	^ self ffiCall: #(float32 skia_font_get_scale_x(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFont >> primGetSize [
-	^ self ffiCall: #(scalar skia_font_get_size(self))
+	^ self ffiCall: #(float32 skia_font_get_size(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaFont >> primGetSkewX [
-	^ self ffiCall: #(scalar skia_font_get_skew_x(self))
+	^ self ffiCall: #(float32 skia_font_get_skew_x(self))
 ]
 
 { #category : #'private - ffi' }
@@ -320,7 +320,7 @@ SkiaFont >> primIsSubpixel [
 
 { #category : #'private - ffi' }
 SkiaFont >> primMeasureText: aGtBoxerString encoding: aSkiaTextEncoding paint: aSkiaPaint bounds: aSkiaRectangleF32 [
-	^ self ffiCall: #(scalar skia_font_measure_text(self,
+	^ self ffiCall: #(float32 skia_font_measure_text(self,
 		GtStringBox aGtBoxerString,
 		SkiaTextEncoding aSkiaTextEncoding,
 		SkiaPaint aSkiaPaint,
@@ -344,7 +344,7 @@ SkiaFont >> primSetSubpixel: aBoolean [
 
 { #category : #'private - ffi' }
 SkiaFont >> primText: aGtBoxerString toGlyphs: aGtBoxerArrayU16 encoding: aSkiaTextEncoding paint: aSkiaPaint bounds: aSkiaRectangleF32 [
-	^ self ffiCall: #(scalar skia_font_text_to_glyphs(self,
+	^ self ffiCall: #(float32 skia_font_text_to_glyphs(self,
 		GtStringBox aGtBoxerString,
 		SkiaTextEncoding aSkiaTextEncoding,
 		GtArrayBoxU16 aGtBoxerArrayU16,

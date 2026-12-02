@@ -64,10 +64,10 @@ SkiaPictureRecorder >> finishRecording [
 SkiaPictureRecorder >> primBeginRecordingLeft: aLeft top: aTop right: aRight bottom: aBottom [
 	^ self ffiCall: #(void* skia_picture_recorder_begin_recording(
 		self,
-		scalar aLeft,
-		scalar aTop,
-		scalar aRight,
-		scalar aBottom))
+		float32 aLeft,
+		float32 aTop,
+		float32 aRight,
+		float32 aBottom))
 ]
 
 { #category : #'private - ffi' }

@@ -199,8 +199,8 @@ SkiaPath >> pointsCount [
 { #category : #'private - ffi' }
 SkiaPath >> primArcToLeft: aLeft top: aTop right: aRight bottom: aBottom start: aStartAngle sweep: aSweepAngle forceMove: isForceMoveTo absolute: isAbsolute [
 	^ self ffiCall: #(void skia_path_arc_to(self,
-		scalar aLeft, scalar aTop, scalar aRight, scalar aBottom,
-		scalar aStartAngle, scalar aSweepAngle,
+		float32 aLeft, float32 aTop, float32 aRight, float32 aBottom,
+		float32 aStartAngle, float32 aSweepAngle,
 		bool isForceMoveTo, bool isAbsolute))
 ]
 
@@ -217,9 +217,9 @@ SkiaPath >> primContainsPointX: aX y: aY [
 { #category : #'private - ffi' }
 SkiaPath >> primCubicToX: aX Y: aY viaX: aViaX Y: aViaY andX: anOtherViaX Y: anOtherViaY absolute: isAbsolute [
 	^ self ffiCall: #(void skia_path_cubic_to(self,
-		scalar aViaX, scalar aViaY,
-		scalar anOtherViaX, scalar anOtherViaY,
-		scalar aX, scalar aY,
+		float32 aViaX, float32 aViaY,
+		float32 anOtherViaX, float32 anOtherViaY,
+		float32 aX, float32 aY,
 		bool isAbsolute))
 ]
 
@@ -245,12 +245,12 @@ SkiaPath >> primGetStrokeBounds: aSkiaRectangleF32 paint: aSkiaPaint [
 
 { #category : #'private - ffi' }
 SkiaPath >> primLineToX: aX Y: aY absolute: isAbsolute [
-	^ self ffiCall: #(void skia_path_line_to(self, scalar aX, scalar aY, bool isAbsolute))
+	^ self ffiCall: #(void skia_path_line_to(self, float32 aX, float32 aY, bool isAbsolute))
 ]
 
 { #category : #'private - ffi' }
 SkiaPath >> primMoveToX: aX Y: aY absolute: isAbsolute [
-	^ self ffiCall: #(void skia_path_move_to(self, scalar aX, scalar aY, bool isAbsolute))
+	^ self ffiCall: #(void skia_path_move_to(self, float32 aX, float32 aY, bool isAbsolute))
 ]
 
 { #category : #'private - ffi' }
@@ -261,8 +261,8 @@ SkiaPath >> primPointsCount [
 { #category : #'private - ffi' }
 SkiaPath >> primQuadToX: aX Y: aY viaX: aViaX Y: aViaY absolute: isAbsolute [
 	^ self ffiCall: #(void skia_path_quad_to(self,
-		scalar aViaX, scalar aViaY,
-		scalar aX, scalar aY,
+		float32 aViaX, float32 aViaY,
+		float32 aX, float32 aY,
 		bool isAbsolute))
 ]
 

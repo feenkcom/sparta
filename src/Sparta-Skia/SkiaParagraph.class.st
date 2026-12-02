@@ -272,7 +272,7 @@ SkiaParagraph >> primGetCharCount [
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetCharPositionAtX: aX y: aY [
-	^ self ffiCall: #(size_t skia_paragraph_get_char_position_at_coordinate(self, scalar aX, scalar aY))
+	^ self ffiCall: #(size_t skia_paragraph_get_char_position_at_coordinate(self, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }
@@ -282,12 +282,12 @@ SkiaParagraph >> primGetGlyphOffsetForCharOffset: anOffset [
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetGlyphPositionAtX: aX y: aY [
-	^ self ffiCall: #(int32 skia_paragraph_get_glyph_position_at_coordinate(self, scalar aX, scalar aY))
+	^ self ffiCall: #(int32 skia_paragraph_get_glyph_position_at_coordinate(self, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetHeight [
-	^ self ffiCall: #(scalar skia_paragraph_get_height(self))
+	^ self ffiCall: #(float32 skia_paragraph_get_height(self))
 ]
 
 { #category : #'private - ffi' }
@@ -297,12 +297,12 @@ SkiaParagraph >> primGetLineEnd: anIndex [
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetLineHeight: anIndex [
-	^ self ffiCall: #(scalar skia_paragraph_get_line_height(self, size_t anIndex))
+	^ self ffiCall: #(float32 skia_paragraph_get_line_height(self, size_t anIndex))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetLineIndexAtX: aX y: aY [
-	^ self ffiCall: #(size_t skia_paragraph_get_line_index_at_coordinate(self, scalar aY, scalar aY))
+	^ self ffiCall: #(size_t skia_paragraph_get_line_index_at_coordinate(self, float32 aY, float32 aY))
 ]
 
 { #category : #'private - ffi' }
@@ -317,17 +317,17 @@ SkiaParagraph >> primGetLineNumber [
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetLineWidth: anIndex [
-	^ self ffiCall: #(scalar skia_paragraph_get_line_width(self, size_t anIndex))
+	^ self ffiCall: #(float32 skia_paragraph_get_line_width(self, size_t anIndex))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetLongestLine [
-	^ self ffiCall: #(scalar skia_paragraph_get_longest_line(self))
+	^ self ffiCall: #(float32 skia_paragraph_get_longest_line(self))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primGetMaxWidth [
-	^ self ffiCall: #(scalar skia_paragraph_get_max_width(self))
+	^ self ffiCall: #(float32 skia_paragraph_get_max_width(self))
 ]
 
 { #category : #'private - ffi' }
@@ -357,12 +357,12 @@ SkiaParagraph >> primGetRectsForPlaceholders [
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primLayout: aWidth [
-	self ffiCall: #(void skia_paragraph_layout(self, scalar aWidth))
+	self ffiCall: #(void skia_paragraph_layout(self, float32 aWidth))
 ]
 
 { #category : #'private - ffi' }
 SkiaParagraph >> primPaint: aCanvas x: aX y: aY [
-	self ffiCall: #(void skia_paragraph_paint(self, SkiaSurfaceCanvas aCanvas, scalar aX, scalar aY))
+	self ffiCall: #(void skia_paragraph_paint(self, SkiaSurfaceCanvas aCanvas, float32 aX, float32 aY))
 ]
 
 { #category : #'private - ffi' }

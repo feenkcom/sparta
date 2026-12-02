@@ -19,10 +19,10 @@ SkiaSvgSurface class >> bounds: aRectangle during: aBlock [
 { #category : #'private - ffi' }
 SkiaSvgSurface class >> primNewLeft: aLeft top: aTop width: aWidth height: aHeight flags: flagsNumber [
 	self ffiCall: #(void* skia_svg_canvas_new(
-		scalar aLeft,
-		scalar aTop,
-		scalar aWidth,
-		scalar aHeight,
+		float32 aLeft,
+		float32 aTop,
+		float32 aWidth,
+		float32 aHeight,
 		uint32 flagsNumber))
 ]
 

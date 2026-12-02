@@ -38,7 +38,7 @@ SkiaParagraphStyle >> maxLines: aNumber [
 
 { #category : #'private - ffi' }
 SkiaParagraphStyle >> primGetHeight [
-	^ self ffiCall: #(scalar skia_paragraph_style_get_height(self))
+	^ self ffiCall: #(float32 skia_paragraph_style_get_height(self))
 ]
 
 { #category : #'private - ffi' }
@@ -53,7 +53,7 @@ SkiaParagraphStyle >> primGetTextStyle [
 
 { #category : #'private - ffi' }
 SkiaParagraphStyle >> primSetHeight: aHeight [
-	self ffiCall: #(void skia_paragraph_style_set_height(self, scalar aHeight))
+	self ffiCall: #(void skia_paragraph_style_set_height(self, float32 aHeight))
 ]
 
 { #category : #'private - ffi' }
