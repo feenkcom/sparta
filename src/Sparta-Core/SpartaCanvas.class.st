@@ -927,3 +927,11 @@ SpartaCanvas >> transformationBuilder [
 SpartaCanvas >> turbulenceFilter [
 	^ self subclassResponsibility
 ]
+
+{ #category : #converting }
+SpartaCanvas >> writePngTo: aFileReference ifUnsupported: aBlock [
+	"Encode what I drew as a PNG file at aFileReference if my backend has a PNG encoder,
+	otherwise evaluate aBlock"
+
+	^ aBlock value
+]
