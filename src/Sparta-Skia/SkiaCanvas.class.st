@@ -464,3 +464,35 @@ SkiaCanvas >> transformationBuilder [
 
 	^ SkiaTransformationBuilder new
 ]
+
+{ #category : #'private - converting' }
+SkiaCanvas >> writeNativePngOnDisk: aFileReference [
+	self snapshotDuring: [ :anImage | anImage savePng: aFileReference fullName ]
+]
+
+{ #category : #'private - converting' }
+SkiaCanvas >> writeNativePngThroughTemporaryFile: aFileReference [
+	| aTemporary |
+	aTemporary := FileReference newTempFilePrefix: 'sparta-' suffix: '.png'.
+	[ self writeNativePngOnDisk: aTemporary.
+	aFileReference ensureDelete.
+	aFileReference binaryWriteStreamDo: [ :anOutput |
+		aTemporary binaryReadStreamDo: [ :anInput | anOutput nextPutAll: anInput upToEnd ] ] ]
+		ensure: [ aTemporary ensureDelete ]
+]
+
+{ #category : #converting }
+SkiaCanvas >> writePngTo: aFileReference ifUnsupported: aBlock [
+	"Encode what I drew as a PNG file using Skia's native encoder.
+	Translucent pixels are written with straight (un-premultiplied) alpha.
+	Skia can only write to a path on disk, so a file on another file system
+	is written through a temporary file. Evaluate aBlock if Skia fails"
+
+	| aTarget |
+	aTarget := aFileReference asFileReference.
+	[ aTarget fileSystem isDiskFileSystem
+		ifTrue: [ self writeNativePngOnDisk: aTarget ]
+		ifFalse: [ self writeNativePngThroughTemporaryFile: aTarget ] ]
+		on: AssertionFailure
+		do: [ :anError | ^ aBlock value ]
+]
